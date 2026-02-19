@@ -1,5 +1,4 @@
 fastapi
-uvicorn[standard]
-httpx
-pydantic
-python-dotenv
+uvicorn
+python-json-logger
+prometheus-client
